@@ -1,14 +1,17 @@
 TTN MAD V2 es un nodo LoRaWAN desarrollado por la comunidad The Things Network Madrid con los siguientes requerimientos:
-* Flexibilidad: Permite abordar muchos casos de uso gracias a sus diversas configuraciones.
+
+* Flexibilidad. Permite abordar muchos casos de uso gracias a sus diversas configuraciones.
 * Tamaño reducido y bajo consumo.
 * Montaje DIY.
 * Bajo coste.
+
 TTN MAD V2.2 es un nodo IoT (Internet of Things), es decir, un dispositivo capaz de enviar las mediciones de sus sensores (puerta abierta, temperatura, presión, humedad, acelerómetro…) a Internet, y de recibir instrucciones de Internet para controlar sus actuadores (LED, buzzer…).
 TTN MAD V2.2 utiliza la tecnología de radio LoRa, cuyas principales características son:
-•	Funciona en la frecuencia de 868 MHz. Esta frecuencia se encuentra dentro de las denominadas bandas ISM (industrial, científica y médica), que son bandas libres, es decir, bandas que cualquiera puede usar libremente (sin abonar tasas) cumpliendo las restricciones que impone la norma (básicamente transmitir por debajo de 25 mW y cumplir un ciclo de trabajo máximo del 1%).
-•	Tiene un largo alcance: desde cientos de metros en zonas muy densamente urbanas, hasta kilómetros en zonas rurales. Su nivel de penetración es alto, y es muy resistente a interferencias.
-•	Consume muy poca energía; un nodo como el TTN MAD V2.2 puede durar años con un mismo juego de baterías.
-•	Es muy lenta; la velocidad de transmisión máxima es 50 Kbps. Esto, unido a las restricciones de ciclo de trabajo, impide utilizar LoRa para enviar flujos de audio o vídeo. La carga de pago máxima de un paquete LoRa son 222 bytes. Por este motivo LoRa se utiliza principalmente en aplicaciones de telemetría y actuación básicas.
+
+* Funciona en la frecuencia de 868 MHz. Esta frecuencia se encuentra dentro de las denominadas bandas ISM (industrial, científica y médica), que son bandas libres, es decir, bandas que cualquiera puede usar libremente (sin abonar tasas) cumpliendo las restricciones que impone la norma (básicamente transmitir por debajo de 25 mW y cumplir un ciclo de trabajo máximo del 1%).
+* Tiene un largo alcance: desde cientos de metros en zonas muy densamente urbanas, hasta kilómetros en zonas rurales. Su nivel de penetración es alto, y es muy resistente a interferencias.
+* Consume muy poca energía; un nodo como el TTN MAD V2.2 puede durar años con un mismo juego de baterías.
+* Es muy lenta; la velocidad de transmisión máxima es 50 Kbps. Esto, unido a las restricciones de ciclo de trabajo, impide utilizar LoRa para enviar flujos de audio o vídeo. La carga de pago máxima de un paquete LoRa son 222 bytes. Por este motivo LoRa se utiliza principalmente en aplicaciones de telemetría y actuación básicas.
 TTN MAD V2.2 es un producto ampliable; en su configuración básica funciona como un simple sensor de puerta abierta, pero pueden añadírsele más componentes a posteriori para ampliar sus posibilidades (sensores de temperatura, presión, humedad, acelerómetro, GPS…)
 TTN MAD V2.2 ha sido diseñado para que cualquier usuario pueda montarlo por sí mismo, al menos en su configuración básica. 
 En la siguiente tabla se resumen las distintas configuraciones de este nodo y sus requerimientos:

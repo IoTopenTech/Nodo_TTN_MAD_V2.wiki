@@ -39,7 +39,9 @@ Extensión BMA253/BMA400|Consiste en un acelerómetro de 3 ejes, con el que pode
 Extensión PIR|El PIR es un sensor de presencia.|Requiere la extensión auxiliar booster.
 Extensión GPS|Permite añadir un GPS + Mangnetómetro|Requiere las extensiones auxiliares booster, I2C y puerto de ampliación.
 
-TTN MAD V2.2 está basado en un Arduino Pro Mini para que resulte fácil de programar y familiar a cualquiera con cierta experiencia en el contexto maker. Pero esto también impone una limitación: la memoria de programa disponible en el Arduino Pro Mini es de sólo 32 KBytes. Por este motivo, puede resultar muy complicado hacer funcionar a la vez algunas de las extensiones que requieren más código; como el GPS, acelerómetro o BME280. Se recomienda, al menos inicialmente, no integrar más de una de estas extensiones en el mismo nodo.
+TTN MAD V2.2 está basado en un Arduino Pro Mini para que resulte fácil de programar y familiar a cualquiera con cierta experiencia en el contexto maker. Pero esto también impone una limitación: la memoria de programa disponible en el Arduino Pro Mini es de sólo 32 KBytes. Por este motivo, puede resultar muy complicado hacer funcionar simultáneamente algunas de las extensiones que requieren más código; como el GPS, acelerómetro o BME280. Se recomienda, al menos inicialmente, no integrar más de una de estas extensiones en el mismo nodo.
+
 La configuración básica puede montarse utilizando un sencillo soldador de lápiz, pues la mayoría de los componentes son de orificio pasante o con pads castelados.
-Sin embargo, las extensiones auxiliares utilizan componentes de montaje superficial para los que se recomienda disponer de un soldador de aire caliente o un horno de reflow.
+
+Sin embargo, las extensiones utilizan componentes de montaje superficial para los que se recomienda disponer de un soldador de aire caliente o un horno de reflow.
 

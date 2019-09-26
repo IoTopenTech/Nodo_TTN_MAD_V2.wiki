@@ -1,1 +1,1 @@
-Welcome to the Nodo_TTN_MAD_V2_2 wiki!
+[[1. Qué es Nodo TTN MAD V2|1. Qué es Nodo TTN MAD V2]]

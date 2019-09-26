@@ -1,0 +1,1 @@
+En la siguiente tabla se muestran los componentes necesarios para 

@@ -5,6 +5,8 @@ TTN MAD V2 es un nodo LoRaWAN desarrollado por la comunidad The Things Network M
 * Montaje DIY.
 * Bajo coste.
 
+![photo_2019-09-26_18-22-55](https://user-images.githubusercontent.com/52624907/65706761-72a4f500-e08b-11e9-8a55-eb06da49d2a5.jpg)
+
 TTN MAD V2.2 es un nodo IoT (Internet of Things), es decir, un dispositivo capaz de enviar las mediciones de sus sensores (puerta abierta, temperatura, presión, humedad, acelerómetro…) a Internet, y de recibir instrucciones de Internet para controlar sus actuadores (LED, buzzer…).
 TTN MAD V2.2 utiliza la tecnología de radio LoRa, cuyas principales características son:
 
